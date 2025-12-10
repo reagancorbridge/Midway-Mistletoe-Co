@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All About Mistletoe</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    /* NAV */
+    .topnav {
+      background-color: #f8f8f8;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      border-bottom: 3px solid #d32f2f;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .topnav a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #d32f2f;
+      font-size: 18px;
+    }
+    .topnav a:hover {
+      color: #388e3c;
+      text-decoration: underline;
+    }
+
+    /* LAYOUT */
+    .layout {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+      display: flex;
+      gap: 30px;
+      align-items: flex-start;
+    }
+
+    .card {
+      flex: 2;
+      background-color: #fffdfd;
+      padding: 30px;
+      border-radius: 16px;
+      border-left: 8px solid #d32f2f;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .side-video {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 40px;
+      color: #d32f2f;
+      text-decoration: underline;
+    }
+    h3 {
+      font-size: 24px;
+      color: #388e3c;
+      text-decoration: underline;
+      margin-top: 25px;
+    }
+    p, ul {
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    ul { padding-left: 22px; }
+
+    img {
+      display: block;
+      margin: 20px auto;
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    /* TABLEAU */
+    .tableau-container {
+      max-width: 700px;
+      margin: 25px auto;
+    }
+    .tableau-caption {
+      text-align: center;
+      font-size: 18px;
+      font-style: italic;
+      margin-top: 10px;
+      color: #2e7d32;
+    }
+
+    /* YOUTUBE */
+    .video-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 177.78%;
+      height: 0;
+      background-color: #000;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .video-container iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: none;
+    }
+    .video-caption {
+      font-style: italic;
+      text-align: center;
+      color: #555;
+    }
+
+    @media (max-width: 900px) {
+      .layout { flex-direction: column; }
+    }
+  </style>
+</head>
+
+<body id="top">
+
+  <!-- NAV -->
+  <nav class="topnav">
+    <a href="index.html">Home</a>
+    <a href="about.html">All About Mistletoe</a>
+    <a href="buy.html">Where to Buy</a>
+    <a href="hang.html">How to Hang</a>
+    <a href="story.html">My Story & Resume</a>
+    <a href="contact.html">Contact</a>
+    <a href="mistletoecatch.html">Game</a>
+  </nav>
+
+  <div class="layout">
+
+    <!-- MAIN CONTENT -->
+    <section class="card" id="about">
+
+      <h1>All About Mistletoe</h1>
+
+      <h3>1. What is Mistletoe?</h3>
+      <p>Mistletoe is a type of parasitic plant that grows on the branches of trees. It has small, oval-shaped green leaves and white berries. The most famous holiday species are <em>Viscum album</em> (European mistletoe) and <em>Phoradendron leucarpum</em> (American mistletoe).</p>
+
+      <h3>2. Origins and Mythology</h3>
+      <p>Mistletoe has a rich ancient history:</p>
+      <ul>
+        <li><strong>Celtic & Druid Traditions:</strong> A sacred plant believed to bring healing and protection.</li>
+        <li><strong>Norse Mythology:</strong> Linked to the story of Balder—giving rise to the kissing tradition.</li>
+        <li><strong>Roman Times:</strong> A symbol of peace and reconciliation.</li>
+      </ul>
+
+      <img src="fresh_mistletoe_hanging_on_tree.webp" alt="fresh mistletoe">
+
+      <h3>3. Mistletoe and Christmas</h3>
+      <p>Mistletoe became a Christmas symbol in 18th-century England. Hanging mistletoe represents:</p>
+      <ul>
+        <li>Love & romance</li>
+        <li>Peace & goodwill</li>
+        <li>Luck & protection</li>
+      </ul>
+
+      <p>Families hang it in doorways to invite joy and holiday magic.</p>
+
+      <h3>4. Where Mistletoe Grows</h3>
+      <ul>
+        <li><strong>Europe:</strong> Apple trees, oak trees, poplar trees</li>
+        <li><strong>North America:</strong> Hardwood trees such as oak and hickory</li>
+        <li><strong>Worldwide:</strong> Australia, Africa, and Asia also have native varieties</li>
+      </ul>
+
+      <!-- TABLEAU GRAPH -->
+      <div class="tableau-container">
+        <div class='tableauPlaceholder' id='vizMist' style='position: relative'>
+          <noscript>
+            <a href='#'>
+              <img alt='Tableau Chart'
+              src='https://public.tableau.com/static/images/ZZ/ZZFT9N36F/1.png'
+              style='border:none;' />
+            </a>
+          </noscript>
+
+          <object class='tableauViz' style='display:none;'>
+            <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+            <param name='embed_code_version' value='3' />
+            <param name='path' value='shared/ZZFT9N36F' />
+            <param name='toolbar' value='yes' />
+            <param name='static_image' value='https://public.tableau.com/static/images/ZZ/ZZFT9N36F/1.png' />
+            <param name='animate_transition' value='yes' />
+            <param name='display_static_image' value='yes' />
+            <param name='display_spinner' value='yes' />
+            <param name='display_overlay' value='yes' />
+            <param name='display_count' value='yes' />
+            <param name='language' value='en-US' />
+          </object>
+        </div>
+      </div>
+
+      <p class="tableau-caption">
+        Check out how peaceful the world is! This can be attributed to mistletoe!
+      </p>
+
+      <h3>5. Fun Facts</h3>
+      <ul>
+        <li>Birds spread mistletoe seeds by eating the berries.</li>
+        <li>Mistletoe can live for many years on the same tree.</li>
+        <li>Some traditions say mistletoe protects homes from misfortune.</li>
+      </ul>
+
+      <!-- Back to Top Button -->
+      <p style="text-align:center; margin-top:40px;">
+        <a href="#top" style="color:#2e7d32; font-size:20px; font-weight:700;">
+          ↑ Back to Top ↑
+        </a>
+      </p>
+
+    </section>
+
+    <!-- SIDE VIDEO -->
+    <aside class="side-video">
+      <div class="video-container">
+        <iframe 
+          src="https://www.youtube.com/embed/Fm590UflAbw"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="video-caption">More fun facts about mistletoe</p>
+    </aside>
+
+  </div>
+
+  <!-- TABLEAU SCRIPT -->
+  <script type='text/javascript'>
+    var divElement = document.getElementById('vizMist');
+    var vizElement = divElement.getElementsByTagName('object')[0];
+
+    vizElement.style.width = '100%';
+    vizElement.style.height = '600px';
+
+    var scriptElement = document.createElement('script');
+    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+  </script>
+
+</body>
+</html>
